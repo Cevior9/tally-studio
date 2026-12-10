@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Sketchbook Uploader</title>
+<meta name="description" content="How Sketchbook Uploader handles YouTube data.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+  <p><a href="sketchbook.html">Sketchbook Uploader</a></p>
+  <h1>Privacy policy</h1>
+  <p>Effective 10 December 2026</p>
+  <p class="lede">Sketchbook Uploader is a private tool that Tally Studio uses to upload its own finished videos to its own YouTube channel, Sketchbook History. It is not offered to the public: it runs on the owner's computer, only the owner uses it, and it connects only to that one channel.</p>
+
+  <dl>
+    <dt>Operator</dt><dd>Tally Studio</dd>
+    <dt>Contact and deletion requests</dt><dd><a href="mailto:thanosgoik@gmail.com">thanosgoik@gmail.com</a></dd>
+  </dl>
+
+  <h2>YouTube API Services</h2>
+  <p>Sketchbook Uploader uses YouTube API Services. YouTube use is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google handles data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Sketchbook Uploader is not operated or endorsed by Google or YouTube.</p>
+
+  <h2>What it receives from Google</h2>
+  <p>When the owner connects the channel, Google asks the owner to approve one permission, <code>youtube.force-ssl</code> (manage the YouTube account). The uploader needs it to upload a video, set its thumbnail, read the uploaded video back and change its visibility. The permission is wider than that use: the uploader has no function that deletes videos, and it does not read or write comments, ratings or captions.</p>
+  <p>Through that permission the uploader reads only: the ID of the connected channel, to confirm it is Sketchbook History, and for a video it has just uploaded, its ID, title, description, length, processing and visibility status and thumbnail image.</p>
+  <p>It never receives the owner's Google password. It does not read viewer identities, comments, YouTube Analytics or Gmail.</p>
+
+  <h2>What it stores</h2>
+  <ul>
+    <li>The connection: the desktop client's ID and secret, the channel ID and Google's refresh token, in one file on the owner's computer, encrypted by Windows for the owner's Windows user. Short-lived access tokens are kept in memory only.</li>
+    <li>For each upload, in the owner's project files: the title, description and tags that were sent, the chosen thumbnail and visibility, the YouTube video ID and link, the upload date and the result of the checks. An unfinished upload's session address is stored encrypted until the upload ends.</li>
+  </ul>
+
+  <h2>How the data is used and shared</h2>
+  <p>The stored data is used to verify the channel, upload the owner's videos, check each upload and prevent a second upload of the same video. Video files, their details and the required declarations go to Google through its official APIs. Nothing is sold, used for advertising or sent to any other party.</p>
+  <p>The videos are prepared with AI tools that can read the owner's project files, including the record of each upload described above. The Google connection file is stored outside those files, and the uploader sends no token, client secret or other credential to any AI service.</p>
+
+  <h2>Disconnecting and deleting data</h2>
+  <ul>
+    <li>The owner can remove the uploader's access at any time in the Google Account, under third-party connections.</li>
+    <li>Deleting the connection file from the computer removes the stored client and refresh token. The uploader has no disconnect button of its own.</li>
+    <li>Upload records stay in the project files until the owner deletes them. Removing access does not delete videos already on YouTube; those are managed in YouTube Studio.</li>
+    <li>Contact <a href="mailto:thanosgoik@gmail.com">thanosgoik@gmail.com</a> about any other deletion request.</li>
+  </ul>
+
+  <h2>Security</h2>
+  <p>The uploader's page answers only on the owner's own computer and accepts an upload only from that page, with a second confirming click. The connection file is encrypted and is kept out of the project's files and version history.</p>
+
+  <h2>These pages</h2>
+  <p>These information pages are hosted on GitHub Pages. Our static HTML and CSS add no cookies, tracking scripts or analytics. GitHub logs visitors' IP addresses for security, as explained in its Pages documentation and Privacy Statement. Following an external link or sending email uses that provider's services and policies.</p>
+
+  <h2>Changes</h2>
+  <p>When the way Sketchbook Uploader uses data changes, this page and its date are updated.</p>
+</main>
+<footer>
+  <span>© 2026 Tally Studio</span>
+  <a href="sketchbook.html">Sketchbook Uploader</a>
+</footer>
+</body>
+</html>
